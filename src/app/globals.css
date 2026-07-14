@@ -3,6 +3,17 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #1A1A1D;
+  --secondary: #676772;
+  --subtle: #E6E6E9;
+  --subtle-01: #CDCDD2;
+  --layer-accent: #CED2FE;
+  --link-primary: #0717C9;
+  --button-primary: #091DFB;
+  --layer-02: #E6E8FF;
+  --layer-03: #CED2FE;
+  --text-placeholder: #B3B3BC;
+
 }
 
 @theme inline {
@@ -10,6 +21,17 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-secondary: var(--secondary);
+  --color-primary: var(--primary);
+  --color-subtle: var(--subtle);
+  --color-subtle-01: var(--subtle-01);
+  --color-layer-accent: var(--layer-accent);
+  --color-link-primary: var(--link-primary);
+  --color-button-primary: var(--button-primary);
+  --color-layer-02: var(--layer-02);
+  --color-layer-03: var(--layer-03);
+  --color-text-placeholder: var(--text-placeholder);
+
 }
 
 @media (prefers-color-scheme: dark) {
